@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-11-29T05:01:46.7445844+00:00",
+  "generated_at_utc": "2026-11-29T07:01:34.7799229+00:00",
   "snapshots": [
-    {
-      "timestamp_utc": "2026-11-01T07:01:51+00:00",
-      "source_timestamp_utc": "2026-11-01T07:01:51+00:00",
-      "filename": "clouds-live-20261101070151.png",
-      "width": 1536,
-      "height": 768,
-      "sha256": "1728a1c939d590207b72d14dfe177c4bdaab89b203672bf778f0843e8768eb67"
-    },
     {
       "timestamp_utc": "2026-11-02T07:01:24+00:00",
       "source_timestamp_utc": "2026-11-02T07:01:24+00:00",
@@ -161,6 +153,14 @@
       "width": 1536,
       "height": 768,
       "sha256": "dfe6cc6ae2aecdda5f5e053aee34923a2b98bedbc5ce6f401aacaec2c54dafa0"
+    },
+    {
+      "timestamp_utc": "2026-11-29T07:01:26+00:00",
+      "source_timestamp_utc": "2026-11-29T07:01:26+00:00",
+      "filename": "clouds-live-20261129070126.png",
+      "width": 1536,
+      "height": 768,
+      "sha256": "3b8dd93e85d55b612940e46bd96ecafef5ffde324d1e7842762e6e35ba18d088"
     }
   ]
 }
