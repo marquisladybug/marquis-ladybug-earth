@@ -3,6 +3,6 @@
   "SatelliteId": "goes-west",
   "DisplayName": "GOES-West",
   "SourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=51850\u0026FORMAT=tle",
-  "DownloadedAtUtc": "2026-12-01T07:01:48.836432+00:00",
-  "TleEpochUtc": "2026-11-30T22:55:19.3543679Z"
+  "DownloadedAtUtc": "2026-12-02T07:01:33.6119001+00:00",
+  "TleEpochUtc": "2026-12-01T22:43:19.31232Z"
 }
