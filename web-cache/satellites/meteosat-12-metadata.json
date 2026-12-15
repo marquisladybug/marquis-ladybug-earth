@@ -3,6 +3,6 @@
   "SatelliteId": "meteosat-12",
   "DisplayName": "Meteosat-12",
   "SourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=54743\u0026FORMAT=tle",
-  "DownloadedAtUtc": "2026-12-14T07:01:44.7672098+00:00",
-  "TleEpochUtc": "2026-12-13T22:45:07.4911679Z"
+  "DownloadedAtUtc": "2026-12-15T07:01:46.0537053+00:00",
+  "TleEpochUtc": "2026-12-14T20:59:09.648672Z"
 }

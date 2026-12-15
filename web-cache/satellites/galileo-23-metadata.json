@@ -3,6 +3,6 @@
   "SatelliteId": "galileo-23",
   "DisplayName": "Galileo 23",
   "SourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=43566\u0026FORMAT=tle",
-  "DownloadedAtUtc": "2026-12-14T07:01:45.0575969+00:00",
-  "TleEpochUtc": "2026-12-12T05:46:02.932608Z"
+  "DownloadedAtUtc": "2026-12-15T07:01:48.4110885+00:00",
+  "TleEpochUtc": "2026-12-14T00:00:05.9529599Z"
 }
