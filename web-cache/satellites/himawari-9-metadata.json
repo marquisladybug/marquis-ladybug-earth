@@ -3,6 +3,6 @@
   "SatelliteId": "himawari-9",
   "DisplayName": "Himawari-9",
   "SourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=41836\u0026FORMAT=tle",
-  "DownloadedAtUtc": "2026-12-15T07:01:45.5869532+00:00",
-  "TleEpochUtc": "2026-12-14T16:52:55.447392Z"
+  "DownloadedAtUtc": "2026-12-16T07:01:50.1483975+00:00",
+  "TleEpochUtc": "2026-12-15T19:44:01.325184Z"
 }
