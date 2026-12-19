@@ -3,6 +3,6 @@
   "SatelliteId": "gps-prn-24",
   "DisplayName": "GPS PRN 24",
   "SourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=38833\u0026FORMAT=tle",
-  "DownloadedAtUtc": "2026-12-18T07:01:48.0851076+00:00",
-  "TleEpochUtc": "2026-12-16T19:08:42.5820479Z"
+  "DownloadedAtUtc": "2026-12-19T07:01:36.0434378+00:00",
+  "TleEpochUtc": "2026-12-18T07:02:37.0443839Z"
 }
