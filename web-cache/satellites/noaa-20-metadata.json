@@ -3,6 +3,6 @@
   "SatelliteId": "noaa-20",
   "DisplayName": "NOAA-20",
   "SourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=43013\u0026FORMAT=tle",
-  "DownloadedAtUtc": "2026-12-19T07:01:35.459826+00:00",
-  "TleEpochUtc": "2026-12-18T19:32:43.600128Z"
+  "DownloadedAtUtc": "2026-12-20T07:01:38.2317709+00:00",
+  "TleEpochUtc": "2026-12-19T20:55:11.1898559Z"
 }
